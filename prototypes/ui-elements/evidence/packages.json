@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "parameters": "--include-transitive",
+  "projects": [
+    {
+      "path": "C:/src/.herdr/worktrees/teach-GameEngineAdapter/prototype-60-tui-elements/prototypes/ui-elements/TerminalRunner/TerminalRunner.csproj",
+      "frameworks": [
+        {
+          "framework": "net10.0",
+          "topLevelPackages": [
+            {
+              "id": "Terminal.Gui",
+              "requestedVersion": "2.6.0",
+              "resolvedVersion": "2.6.0"
+            }
+          ],
+          "transitivePackages": [
+            {
+              "id": "ColorHelper",
+              "resolvedVersion": "1.8.1"
+            },
+            {
+              "id": "JetBrains.Annotations",
+              "resolvedVersion": "2026.2.0"
+            },
+            {
+              "id": "Markdig",
+              "resolvedVersion": "1.4.2"
+            },
+            {
+              "id": "Microsoft.Extensions.Configuration",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "Microsoft.Extensions.Configuration.Abstractions",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "Microsoft.Extensions.Configuration.Binder",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "Microsoft.Extensions.Configuration.FileExtensions",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "Microsoft.Extensions.Configuration.Json",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "Microsoft.Extensions.FileProviders.Abstractions",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "Microsoft.Extensions.FileProviders.Physical",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "Microsoft.Extensions.FileSystemGlobbing",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "Microsoft.Extensions.Logging.Abstractions",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "Microsoft.Extensions.Options",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "Microsoft.Extensions.Primitives",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "Onigwrap",
+              "resolvedVersion": "1.0.11"
+            },
+            {
+              "id": "System.Diagnostics.DiagnosticSource",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "System.IO.Abstractions",
+              "resolvedVersion": "23.0.1"
+            },
+            {
+              "id": "System.IO.Pipelines",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "System.Text.Encodings.Web",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "System.Text.Json",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "TestableIO.System.IO.Abstractions",
+              "resolvedVersion": "23.0.1"
+            },
+            {
+              "id": "TestableIO.System.IO.Abstractions.Wrappers",
+              "resolvedVersion": "23.0.1"
+            },
+            {
+              "id": "Testably.Abstractions.FileSystem.Interface",
+              "resolvedVersion": "11.0.0"
+            },
+            {
+              "id": "TextMateSharp",
+              "resolvedVersion": "2.0.5"
+            },
+            {
+              "id": "TextMateSharp.Grammars",
+              "resolvedVersion": "2.0.5"
+            },
+            {
+              "id": "Wcwidth",
+              "resolvedVersion": "5.0.2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

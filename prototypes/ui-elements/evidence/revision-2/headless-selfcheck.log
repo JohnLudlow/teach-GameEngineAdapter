@@ -1,0 +1,114 @@
+HEADLESS SELF-CHECK START 2026-12-07T13:08:07.9973611Z
+Candidate: fake engine-neutral model only; no Terminal.Gui reference in HeadlessSelfCheck.
+
+CHECK H-V1
+INPUTS: Construct the default fake control set.
+EXPECTED: All eight control kinds exist; panelMain -> groupForm -> child nesting; horizontal and vertical layout flags are present.
+ACTUAL: kinds=Button,Label,List,CheckBox,Panel,Group,Tabs,Progress; groupParent=panelMain; nestedChildren=True; layouts=Vertical,Horizontal
+RESULT: PASS
+
+CHECK H-V2
+INPUTS: ScrollBy(panelMain, +36, +18) then ScrollBy(panelMain, -100, -100).
+EXPECTED: First call clamps to content size (36,18); second call clamps to origin (0,0); both events use the supplied origin.
+ACTUAL: firstApplied=36,18; first=36,18; firstEvent=User/0,0->36,18; secondApplied=-36,-18; second=0,0; secondEvent=User/36,18->0,0
+RESULT: PASS
+
+CHECK H-V3-modal-block
+INPUTS: Open modal panel; Activate(btnAction); SetFocus(listItems); AdvanceFocus(+1).
+EXPECTED: Underlying activation and focus attempts return false and emit User Blocked events; focus may advance only to modal descendant btnCloseModal.
+ACTUAL: activate=False; underlyingFocus=False; advanceFocus=True; focus=btnCloseModal; blockedCount=2; origins=User,User
+RESULT: PASS
+
+CHECK H-V3-nonmodal-permits
+INPUTS: Open non-modal panel; Activate(btnSide).
+EXPECTED: Activation returns true and emits a User Activate event for btnSide.
+ACTUAL: activate=True; nonModal=panelSide; last=Activate/User/btnSide
+RESULT: PASS
+
+CHECK H-V3-restore
+INPUTS: Focus listItems; open modal; close with FocusRecovery.Restore.
+EXPECTED: Focus returns to listItems; PanelClosed event records eligible prior focus restoration.
+ACTUAL: closed=True; focus=listItems; modal=(none); last=PanelClosed/listItems/Restored eligible prior focus
+RESULT: PASS
+
+CHECK H-V3-fallback
+INPUTS: Focus btnAction; mark it unavailable; open modal; close with FocusRecovery.Fallback.
+EXPECTED: Focus moves to agreed fallback btnQuit; PanelClosed event records fallback use.
+ACTUAL: closed=True; focus=btnQuit; last=PanelClosed/btnQuit/Used agreed fallback
+RESULT: PASS
+
+CHECK H-V3-empty
+INPUTS: Focus listItems; open non-modal panel; close with FocusRecovery.Empty.
+EXPECTED: Focus is null and PanelClosed event records an empty focus result.
+ACTUAL: closed=True; focus=(none); last=PanelClosed/(none)/Left focus empty
+RESULT: PASS
+
+CHECK H-V4
+INPUTS: Focus listItems; select Gamma; select tabBeta; scroll panelMain to (5,4); change labelStatus and listItems content.
+EXPECTED: Focus, tab, single selection and scroll are unchanged after both content changes; ContentChanged events are emitted.
+ACTUAL: before=[focus=tabBeta; tab=tabBeta; selection=2; scroll=5,4; check=Unchecked]; after=[focus=tabBeta; tab=tabBeta; selection=2; scroll=5,4; check=Unchecked]; changed=True,True; contentEvents=2; lastText=Status: ready [rev2]
+RESULT: PASS
+
+CHECK H-V5-events
+INPUTS: User toggle check; programmatic set Mixed then Checked.
+EXPECTED: User event is Unchecked -> Checked with User origin; programmatic Mixed -> Checked event has Programmatic origin.
+ACTUAL: user=Check/User/Unchecked->Checked/Activation; programmatic=Check/Programmatic/Mixed->Checked/Activation
+RESULT: PASS
+
+CHECK H-V5-single-selection
+INPUTS: SelectItem(listItems, 4); SelectNextItem(listItems) twice.
+EXPECTED: Selection ends at the last item (5) with one integer selection value; each change emits a Selection event.
+ACTUAL: selection=5; selectionValues=1; events=3; last=Zeta->Zeta
+RESULT: PASS
+
+CHECK H-V6-idle
+INPUTS: AdvanceIdle(Programmatic) three times with no user input.
+EXPECTED: Tick=3, determinate=0.3, indeterminate=3, update text reports tick 3; Idle and Progress events use Programmatic origin.
+ACTUAL: tick=3; determinate=0.3; indeterminate=3; text=Idle tick 3 — no input received; idle=3/Programmatic,Programmatic,Programmatic; progress=3/Programmatic,Programmatic,Programmatic
+RESULT: PASS
+
+CHECK R2-wheel-scroll
+INPUTS: Map wheel down/right/up/left through ScrollBy, the same model path used by H/J/K/L.
+EXPECTED: Scroll moves 0,0 -> 0,1 -> 1,1 -> 1,0 -> 0,0 with User origin on all four events.
+ACTUAL: down=0,1; right=1,1; up=1,0; left=0,0; events=4; origins=User,User,User,User
+RESULT: PASS
+
+CHECK R2-list-clicks-beta-tab
+INPUTS: Select Alpha, Beta and Gamma in the list, then select tabBeta.
+EXPECTED: Model focus and active tab become tabBeta; no btnQuit activation is recorded.
+ACTUAL: focus=tabBeta; tab=tabBeta; selection=2; quitActivations=0; last=Tab/tabsDemo
+RESULT: PASS
+
+CHECK R2-keyboard-tab-nav
+INPUTS: AdvanceFocus four times from btnAction, then once more.
+EXPECTED: Focus order reaches tabAlpha then tabBeta and tab state follows focus.
+ACTUAL: order=btnAction,listItems,checkEnabled,btnChange,tabAlpha,tabBeta,btnSide,btnQuit; first=tabAlpha/tabAlpha; second=tabBeta/tabBeta
+RESULT: PASS
+
+CHECK R2-p-model-event
+INPUTS: Set checkbox Mixed then Checked with Programmatic origin.
+EXPECTED: Last non-idle event is Check Mixed->Checked with Programmatic origin.
+ACTUAL: lastNonIdle=Check/Programmatic/Mixed->Checked; check=Checked
+RESULT: PASS
+
+CHECK R2-padding-hover
+INPUTS: N/A
+EXPECTED: N/A
+ACTUAL: Visual padding, TabSpacing and hover styling require a real terminal capture; the headless model has no theme.
+RESULT: NOT RUN
+
+CHECK R2-p-visible
+INPUTS: N/A
+EXPECTED: N/A
+ACTUAL: Visible event-line retention after the one-second timer requires a real terminal capture.
+RESULT: NOT RUN
+
+CHECK H-V6-shell
+INPUTS: N/A
+EXPECTED: N/A
+ACTUAL: Shell usability after normal exit is a real-terminal observation; headless checks do not start or stop a terminal.
+RESULT: NOT RUN
+
+SUMMARY: pass=15 fail=0 not-run=3
+HEADLESS RESULT: PASS
+HEADLESS SELF-CHECK END 2026-12-07T13:08:08.0033770Z

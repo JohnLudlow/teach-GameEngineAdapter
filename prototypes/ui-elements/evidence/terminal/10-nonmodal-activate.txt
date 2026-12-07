@@ -1,0 +1,38 @@
+┌┤Terminal.Gui 2.6.0 candidate — fake model├─────────────────────────────────┐
+│ focus=btnSide tab=tabBeta sel=2:Gamma chk=Checked idle=52                  │
+│╭┤panelMain — scroll viewport 54x14 / content 90x32├╮ ╭┤Non-modal side├───╮ │
+│││ Status: ready [rev2]                            ▲│ │                   │ │
+│││                                                 ░│ │ Underlying control│ │
+│││ █████████                                       ░│ │                   │ │
+│││                                                 ░│ │ ⟦ Side action ⟧▖  │ │
+│││                                                 █│ ╰───────────────────╯ │
+│││ Alpha (rev2)                                    █│                       │
+│││ Beta                                            █│                       │
+│││ Gamma                                           █│                       │
+││╰─────────────────────────────────────────────────█│                       │
+││                                                  █│                       │
+││ ⟦ Exit ⟧▖                                        █│                       │
+││ ▝▀▀▀▀▀▀▀▘                                        █│                       │
+││╭─────╭────╮                                      █│                       │
+│││Alpha│Beta│                                      █│                       │
+││├─────╯    ╰──────────────────────────────────────█│                       │
+│││                                                 █│                       │
+│││ Tab Beta content                                █│                       │
+│││                                                 █│                       │
+││╰─────────────────────────────────────────────────█│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││  BOTTOM-ROW: vertical scroll target              █│                       │
+││                                                  █│                       │
+││                                                  ▼│                       │
+││◄██████████████████████████░░░░░░░░░░░░░░░░░░░░░░► │                       │
+│╰───────────────────────────────────────────────────╯                       │
+│LAST #240 [Programmatic] Progress progressIndeterminate 3->4 - Indeterminate│
+│Tab focus Enter activate B tab H/J/K/L scroll S select T toggle P programmat│
+│scroll=0,18/36,18 det=20% ind=4 modal=none side=panelSide                   │
+└────────────────────────────────────────────────────────────────────────────┘
