@@ -1,0 +1,38 @@
+┌┤Terminal.Gui 2.6.0 candidate — fake model├─────────────────────────────────┐
+│ focus=btnAction tab=tabAlpha sel=0:Alpha chk=Unchecked idle=10             │
+│╭┤panelMain — scroll viewport 54x14 / content 90x32├╮                       │
+│││ ⟦ Action ⟧▖  ☐ Enabled  ⟦ Change content ⟧▖     ▲│                       │
+│││                                                 ░│                       │
+│││ Status: ready                                   █│                       │
+│││                                                 █│                       │
+│││                                                 █│                       │
+│││                                                 █│                       │
+│││                                                 █│                       │
+│││ Alpha                                           █│                       │
+│││ Beta                                            █│                       │
+│││ Gamma                                           █│                       │
+││╰─────────────────────────────────────────────────█│                       │
+││                                                  █│                       │
+││ ⟦ Exit ⟧▖                                        █│                       │
+││ ▝▀▀▀▀▀▀▀▘                                        █│                       │
+││╭─────╮  ╭────╮                                   █│                       │
+│││Alpha│  │Beta│                                   █│                       │
+│││     ╰──┴────┴───────────────────────────────────█│                       │
+│││                                                 █│                       │
+│││ Tab Alpha content                               █│                       │
+│││                                                 █│                       │
+││╰─────────────────────────────────────────────────█│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││                                                  ░│                       │
+││                                                  ░│                       │
+││                                                  ░│                       │
+││                                                  ▼│                       │
+││◄██████████████████████████░░░░░░░░░░░░░░░░░░░░░░► │                       │
+│╰───────────────────────────────────────────────────╯                       │
+│LAST #21 [User] Scroll panelMain 0,0->0,1 - Applied 0,1                     │
+│Tab focus Enter activate B tab H/J/K/L wheel scroll S select T toggle       │
+│P mixed->checked C content M modal N side Esc close F10 exit                │
+│scroll=0,1/36,18 det=0% ind=2 modal=none side=none                          │
+└────────────────────────────────────────────────────────────────────────────┘

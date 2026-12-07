@@ -1,0 +1,19 @@
+SHELL_USABLE_AFTER_EXIT_1
+
+Path
+----
+C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements…
+
+- Set-Location 'C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements'; dotnet TerminalRunner\bin\Release\net10.0\TerminalRunner.dll
+- Set-Location 'C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements'; dotnet TerminalRunner\bin\Release\net10.0\TerminalRunner.dll
+- Set-Location 'C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements'; dotnet TerminalRunner\bin\Release\net10.0\TerminalRunner.dll
+╭─  C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements 1m 37.961s------------------------------------------------ 11:59:56   7- Write-Output 'SHELL_USABLE_AFTER_EXIT_FINAL'; Get-Location
+SHELL_USABLE_AFTER_EXIT_FINAL
+
+Path
+----
+C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements
+
+╭─  C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements----------------------------------------------------------- 11:59:57   7
+|  10.0.400  prototype/60/tui-elements@ ≡  ?1
+╰

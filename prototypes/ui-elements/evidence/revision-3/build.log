@@ -1,0 +1,27 @@
+UTC 2026-12-07T13:41:53Z
+== dotnet build UiModel/UiModel.csproj -c Release --no-restore
+  UiModel -> C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements\UiModel\bin\Release\net10.0\UiModel.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:00.70
+== dotnet build HeadlessSelfCheck/HeadlessSelfCheck.csproj -c Release --no-restore
+  UiModel -> C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements\UiModel\bin\Release\net10.0\UiModel.dll
+  HeadlessSelfCheck -> C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements\HeadlessSelfCheck\bin\Release\net10.0\HeadlessSelfCheck.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.25
+== dotnet build TerminalRunner/TerminalRunner.csproj -c Release --no-restore
+  UiModel -> C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements\UiModel\bin\Release\net10.0\UiModel.dll
+  TerminalRunner -> C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements\TerminalRunner\bin\Release\net10.0\TerminalRunner.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.11
