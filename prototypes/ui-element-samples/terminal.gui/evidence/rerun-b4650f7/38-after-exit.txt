@@ -1,0 +1,13 @@
+
+╭─  C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-60-tui-elements/prototypes/ui-element-samples/terminal.gui 11m 55.9s----------------------------------------------------------------------22:59:03
+|  10.0.404  prototype/60/tui-elements@ ↑1  ?1
+- Write-Output 'RERUN-SHELL-OK'; Get-Location
+RERUN-SHELL-OK
+
+Path
+----
+C:\src\git\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-element-samples…
+
+╭─  C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-60-tui-elements/prototypes/ui-element-samples/terminal.gui---------------------------------------------------------------------------------22:59:04
+|  10.0.404  prototype/60/tui-elements@ ↑1  ?1
+╰
