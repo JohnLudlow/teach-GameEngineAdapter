@@ -28,6 +28,7 @@
 | R4 button `Accepted` via Enter and Space | 27, 28 | Pass: `[User] Activate btnAction` for both keys |
 | R4 list navigation with Up and Down | 29-33 | Pass: selection moves `Gamma->Delta->Gamma->Beta->Alpha (rev2)` and focus stays on the list |
 | R4 `Up` at the top of the list highlights Exit | 35, 36, 37 | Not exercised: focus was on `btnAction` rather than the list at the first `Up`, so the reported case was not reproduced either way |
+| R4 `Up` at the top of the list (second run) | 41-45 `list-edge` | Reproduced as an edge hand-off: `Up` at `Alpha` moves focus to `btnChange` and continues backwards through the form group; `Down` at `Zeta` moves focus to `btnAction`. Focus reached `btnChange`, not Exit, in this host |
 | R4 mouse wheel scroll (vertical, horizontal) | none | Not run: no mouse input was sent |
 | R4 mouse click on a tab header while modal | none | Not run |
 | R4 `F6` leaving model focus on `btnAction` for several presses | 21, 23 | Not reproduced: each `F6` moved focus (6 and 3 presses) |

@@ -147,7 +147,7 @@ origins. These are covered only by the headless checks and are not claimed as na
 | AC009 | PASS | Terminal `terminal/16-shell-usability.txt`, checked separately after alternate-screen exit. |
 | AC010 | PASS | `HeadlessSelfCheck.csproj` has no Terminal.Gui package; `headless-selfcheck.log` lists inputs, expected, actual and result. |
 | AC011 | PASS | This log plus `environment.txt`, package logs and captured commands, inputs and outputs. |
-| AC012 | NOT RUN | User review is pending and must happen with the parent agent; no issue comment or state change was made. |
+| AC012 | USER REVIEWED | User reviewed the revision-4 feedback on 2026-12-08 and recorded dispositions in [USER-REVIEW-ISSUES.md](USER-REVIEW-ISSUES.md#dispositions-user-2026-12-08); no issue comment or state change has been made yet. |
 | AC013 | NOT RUN | Findings are reported back to the parent agent only, as instructed; no GitHub handoff/comment was posted. |
 | AC014 | PASS | Retention record below; branch and worktree kept, no push, PR, merge or deletion. |
 

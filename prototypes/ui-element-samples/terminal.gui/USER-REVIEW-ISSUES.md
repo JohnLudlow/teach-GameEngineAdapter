@@ -232,8 +232,9 @@ See [revision-2 results](evidence/revision-2/RESULTS.md).
 
 ## Revision 4 focus trace (keyboard navigation, issue 3)
 
-Method: a temporary `HasFocusChanged` log on every native view (removed afterwards) while Herdr injected `Tab`, `Shift+Tab`
-and `F6` into pane `wG:p8`. Builds went to a temp output folder because another process held the normal `bin` DLL.
+Method: a temporary `HasFocusChanged` log on every native view (removed afterwards) while Herdr injected `Tab`,
+`Shift+Tab` and `F6` into pane `wG:p8`. Builds went to a temp output folder because another process held the normal
+`bin` DLL.
 
 Observed with the revision 3 code:
 
@@ -246,11 +247,11 @@ Cause 1 (confirmed by the fix test): the `row` container holding Action, Enabled
 with `CanFocus = false`, so Terminal.Gui skipped its children for focus. This corrects the earlier Issue 3 cause: the
 model's focus order and the idle sync were secondary, not the reason the controls were unreachable.
 
-Cause 2 (observed): with `row` focusable, `Tab` went Action -> Enabled -> Change content -> list, then bounced between the
-list and `btnChange`, because the nested `row` view acted as a focus boundary with focus restore. Removing `row` and adding
-the three controls directly to `groupForm` gives a clean `Tab` cycle, but `Tab` then wraps inside `groupForm` and never
-reaches `btnQuit` or the tabs. Setting `TabStop = NoStop` on `groupForm` did not change that. Terminal.Gui semantics are
-therefore: `Tab` cycles within the current group, `F6` moves between groups.
+Cause 2 (observed): with `row` focusable, `Tab` went Action -> Enabled -> Change content -> list, then bounced between
+the list and `btnChange`, because the nested `row` view acted as a focus boundary with focus restore. Removing `row` and
+adding the three controls directly to `groupForm` gives a clean `Tab` cycle, but `Tab` then wraps inside `groupForm` and
+never reaches `btnQuit` or the tabs. Setting `TabStop = NoStop` on `groupForm` did not change that. Terminal.Gui
+semantics are therefore: `Tab` cycles within the current group, `F6` moves between groups.
 
 Cause 3 (observed): `F6` onto the Tabs group raised a focus event for `tabsDemo`, which has no model ID, so the model
 kept its previous focus and the idle sync pulled native focus back. A `HasFocusChanged` handler on `_tabs` now records
@@ -266,22 +267,38 @@ group, the tabs and Exit. Headless self-check is unchanged: 18 pass, 0 fail, 9 n
 
 Still open: one `F6` in the final run left the model on `btnAction` for several presses, probably because the group
 container itself takes focus with no model ID. Plain `Tab` cannot leave `groupForm`; reaching the tabs and Exit needs
-`F6`. Whether the engine-neutral contract should expose group navigation (`F6`-style) is a question for #118.
-The normal `bin` build could not be refreshed because process 14524 held the DLL, so the revision 4 runs used a temp
-build of the same source.
+`F6`. Whether the engine-neutral contract should expose group navigation (`F6`-style) is a question for #118. The normal
+`bin` build could not be refreshed because process 14524 held the DLL, so the revision 4 runs used a temp build of the
+same source.
 
-## Revision 4 user feedback (open, not yet investigated)
+## Revision 4 user feedback
 
+Status at `b4650f7`: the list-edge behaviour is traced below; the other items are described as of revision 4 and await
+your disposition. A terminal re-run is in [evidence/rerun-b4650f7/RESULTS.md](evidence/rerun-b4650f7/RESULTS.md).
+
+- Re-run on the committed build: at the top of the list, `Up` hands native focus to the previous control in the form
+  group (`btnChange`, then Enabled, then Action), and `Down` at the last item hands focus to `btnAction`. Focus did not
+  reach Exit in this host, so the reported "Exit highlighted" was not reproduced; the hand-off itself was.
 - Expectation: `Tab` should move between groups (form, tabs, Exit), not only `F6`. Current Terminal.Gui behaviour is
   `Tab` within a group and `F6` between groups, so this needs either remapping in the adapter or a flatter focus tree.
-- Selecting Beta in the list and pressing Up twice highlights the Exit button. Likely the list hands focus to a neighbour
-  at its edge, or the model's `SelectNextItem`/focus sync disagrees with native focus; not traced.
+- Selecting Beta in the list and pressing Up twice highlights the Exit button. Likely the list hands focus to a
+  neighbour at its edge, or the model's `SelectNextItem`/focus sync disagrees with native focus; not traced.
 - There should be a clear keyboard route to the Enabled checkbox and its sibling controls, with Space activating them.
   Result: after the revision 4 `Tab` fix the checkbox is reachable and Space toggles it. Buttons were not activatable.
-- Exit button did nothing (only `F10` exited). Cause: the buttons subscribed to `View.Activated`, which Terminal.Gui 2.6.0
-  does not raise for a `Button` on Enter, Space or click; buttons raise `Accepting`/`Accepted`. Action, Change content, Exit
-  and Side action were all affected. Fix: subscribe to `Accepted`. Retest in Herdr (temp build): Enter, Space and a click
-  all activate Action, Enter on Change content changes content, and Enter/Space on a focused Exit quits.
+- Exit button did nothing (only `F10` exited). Cause: the buttons subscribed to `View.Activated`, which Terminal.Gui
+  2.6.0 does not raise for a `Button` on Enter, Space or click; buttons raise `Accepting`/`Accepted`. Action, Change
+  content, Exit and Side action were all affected. Fix: subscribe to `Accepted`. Retest in Herdr (temp build): Enter,
+  Space and a click all activate Action, Enter on Change content changes content, and Enter/Space on a focused Exit
+  quits.
+
+### Dispositions (user, 2026-12-08)
+
+| Item | Disposition |
+| --- | --- |
+| `Tab` should move between groups | Accepted as a finding. Terminal.Gui uses `Tab` within a group and `F6` between groups; record for #118 |
+| Up/Down at the list edges hands focus to a neighbour | Accepted as a finding. Native behaviour; record for #118 |
+| Keyboard route to the checkbox; button activation and Exit | Accepted as resolved in revision 4 |
+| Mouse wheel scrolling | Accepted as a known gap (horizontal wheel unverified); record for #118 |
 
 ## Explicit unknowns
 
