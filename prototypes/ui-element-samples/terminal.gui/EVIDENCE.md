@@ -211,13 +211,15 @@ author's recorded observations, not reproducible evidence.
 
 The V1-V6 terminal observations and the AC map above come from the original run, with revision 2 and 3 additions.
 Revision 3 and 4 changed `TerminalRunner/Program.cs` (and the headless self-check for revision 3) after the original
-captures, so those captures do not demonstrate the committed source.
+captures, so those captures do not demonstrate the committed source; the re-run below does.
 
 - Re-verified at `b4650f7` on 2026-12-08: all three projects build with zero warnings and zero errors, and the headless
   self-check passes with 18 pass, 0 fail, 9 not run, matching the revision-3 log. This does not cover terminal
   behaviour.
-- Not re-run at the committed source: every real-terminal check (V1-V6, shell usability) and the revision-4 changes.
-  AC003-AC009 should be read as passing for the revision they were observed against, with a re-run pending.
+- Terminal re-run at `b4650f7` on 2026-12-08: V1-V6, shell usability, and the revision-4 `Tab`, `F6` and button
+  behaviours pass. See [evidence/rerun-b4650f7/RESULTS.md](evidence/rerun-b4650f7/RESULTS.md).
+- Still not run at the committed source: mouse wheel scrolling, mouse click while modal, and the "Up from the list
+  highlights Exit" case. The revision-3 visual criteria (spacing, hover padding) were observed but not assessed.
 - `evidence/final-status.txt` and `evidence/environment.txt` describe the original run only.
 
 ## Retention and disposal record
