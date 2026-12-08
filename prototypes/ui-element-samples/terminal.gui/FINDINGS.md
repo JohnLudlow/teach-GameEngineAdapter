@@ -124,8 +124,11 @@ integration costs for the glue list above. Revision 4 has no committed terminal 
   is a first-class activation state, and how a client should distinguish user from programmatic notifications without
   leaking framework event types.
 - **#118 candidate selection**: compare this evidence with the alternative candidate prototype. Treat the fixed-size and
-  dialog-centring artifacts, transitive dependency count and custom glue as evaluation inputs. Do not treat this
-  prototype as acceptance.
+  dialog-centring artifacts, transitive dependency count and custom glue as evaluation inputs. Also record three
+  user-reviewed findings: `Tab` cycles within a group and `F6` moves between groups, so a flat `Tab` order across groups
+  needs adapter remapping; `Up`/`Down` at the edges of a `ListView` hand focus to a neighbouring control; and mouse
+  wheel scrolling needed an adapter, with horizontal wheel encoding unverified. Do not treat this prototype as
+  acceptance.
 
 ## Disposition
 
