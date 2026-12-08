@@ -8,10 +8,16 @@ native focus or shell cleanup.
 
 - Issue: JohnLudlow/GameEngineAdapter#60, parent Recon Map #49.
 - Approved four-hour window: start `2026-12-07T11:44:41Z`, cap `2026-12-07T15:44:41Z`.
-- Work ended before the cap; no extension was taken.
-- Source revision: `3e35c54e63016a0f344f6b5851689b29133f7535`.
-- Branch: `prototype/60/tui-elements`, local only.
-- Worktree: `C:/src/.herdr/worktrees/teach-GameEngineAdapter/prototype-60-tui-elements`.
+- The original run and revisions 2 and 3 are timestamped within the window (last recorded artefact: revision-3 headless
+  run at `2026-12-07T13:42:09Z`). No extension was approved. Revision 4 has no recorded timestamps, so whether it fell
+  inside the window cannot be established from the retained artefacts; see
+  [Currency of the evidence](#currency-of-the-evidence).
+- Base revision: `3e35c54e63016a0f344f6b5851689b29133f7535`. This is the checkout the experiment started from, not the
+  tested source. The tested source is committed on the branch (`f8ba960`, moved in `4d82538`, cleaned in `b4650f7`);
+  hashes are in [SOURCE-SNAPSHOT.md](SOURCE-SNAPSHOT.md).
+- Branch: `prototype/60/tui-elements`, pushed to `origin`. Pull request #3 targets `main`.
+- Worktree: recorded during the session as `C:/src/.herdr/worktrees/teach-GameEngineAdapter/prototype-60-tui-elements`;
+  it is now `C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-60-tui-elements`.
 - Output: `prototypes/ui-element-samples/terminal.gui/` in that worktree.
 - Herdr: workspace `w1H`, tab `w1H:t1`, calling agent pane `w1H:p1`, final terminal pane `w1H:p4`.
 - Early narrow pane `w1H:p3` was created, found unsuitable and closed. It was created by this session.
@@ -23,7 +29,8 @@ native focus or shell cleanup.
 
 ## Preflight commands and results
 
-Commands were run from `prototypes/ui-element-samples/terminal.gui` (originally `prototypes/ui-elements`) and captured in `evidence/preflight-commands.log`.
+Commands were run from `prototypes/ui-element-samples/terminal.gui` (originally `prototypes/ui-elements`) and captured
+in `evidence/preflight-commands.log`.
 
 ```bash
 dotnet --version
@@ -160,6 +167,59 @@ Original V1-V6 evidence is unchanged. Revision 2 sources, build logs, headless o
   after exit. Focus remained on `w1H:p4`.
 - Full check-by-check evidence: [revision-2 results](evidence/revision-2/RESULTS.md).
 
+## Revision 3 evidence
+
+Revision-3 build log, headless output and terminal captures are under `evidence/revision-3/`. Build and headless run at
+`2026-12-07T13:41:53Z` to `13:42:09Z`; the headless result is PASS, 18 pass, 0 fail, 9 not run.
+
+| Check | Result | Evidence |
+| --- | --- | --- |
+| R3-p-two-step (headless) | PASS | Mixed set first, Checked after a delayed timeout; last event `Check/Programmatic/Mixed->Checked`. |
+| R3-modal-close-repeat (headless) | PASS | Two open/close cycles leave modal state empty and record two `PanelClosed` events. |
+| R3-modal-blocks-tab (headless) | PASS | `SelectTab(tabBeta)` while modal returns false, tab stays `tabAlpha`, User `Blocked` event recorded. |
+| P intermediate and final glyphs (terminal) | PASS | `02-p-intermediate.txt` shows `chk=Mixed`; `03-p-final.txt` shows `chk=Checked` with `[Programmatic] Check ... Mixed->Checked`. |
+| Modal remnants after close (terminal) | Fixed | `05-modal-closed-remnants.txt` retains the failure; after positioning the dialog, `08-modal-closed.txt` shows none. Repeat open/close in `09-*` and `10-*`. |
+| Tab click while modal (terminal) | Observed, not assessed | `17-*` and `18-*`: with the modal open and tab `tabBeta` selected, a pointer click left tab and focus on `tabBeta` and recorded no new event (last event stays `PanelOpened`). The click target and expected outcome are not recorded in a results file, so this is not claimed as a pass. `19-*` closes the modal and restores `tabBeta`. |
+| Checkbox/tab-header spacing (headless) | NOT RUN | Requires a real terminal; see the tab spacing note below. |
+
+Tab spacing note: the revision-2 results and `FINDINGS.md` state `Tabs.TabSpacing` was set to 2, and
+`evidence/revision-2/01-start.txt` shows a gap (`│Alpha│  │Beta│`). The committed source has `TabSpacing = 0`
+(`TerminalRunner/Program.cs` line 155) and `evidence/revision-3/01-start.txt` shows adjacent headers (`│Alpha││Beta│`).
+The cause of the change is not recorded.
+
+## Revision 4 evidence
+
+Revision 4 addressed the review feedback on keyboard navigation and button activation. It is documented in
+[USER-REVIEW-ISSUES.md](USER-REVIEW-ISSUES.md#revision-4-focus-trace-keyboard-navigation-issue-3) and has
+**no committed terminal captures**: runs used a temporary build in Herdr pane `wG:p8` because another process held the
+normal output DLL, and the temporary `HasFocusChanged` logging was removed afterwards. The results are therefore the
+author's recorded observations, not reproducible evidence.
+
+- Native focus was unreachable for Action, Enabled and Change content because their container was not focusable. The
+  container was removed and the controls added directly to the group. `Tab` now cycles within the form group; `F6` moves
+  between groups.
+
+- A `_tabs.HasFocusChanged` handler now records the active tab header as model focus.
+
+- Buttons subscribed to `View.Activated`, which Terminal.Gui 2.6.0 does not raise for `Button`; they now subscribe to
+  `Accepted`, and Enter, Space and click activate Action, Change content and Exit.
+
+- Open items: `Tab` does not move between groups, Up from the list highlights Exit, and one `F6` left model focus on
+  `btnAction` for several presses.
+
+## Currency of the evidence
+
+The V1-V6 terminal observations and the AC map above come from the original run, with revision 2 and 3 additions.
+Revision 3 and 4 changed `TerminalRunner/Program.cs` (and the headless self-check for revision 3) after the original
+captures, so those captures do not demonstrate the committed source.
+
+- Re-verified at `b4650f7` on 2026-12-08: all three projects build with zero warnings and zero errors, and the headless
+  self-check passes with 18 pass, 0 fail, 9 not run, matching the revision-3 log. This does not cover terminal
+  behaviour.
+- Not re-run at the committed source: every real-terminal check (V1-V6, shell usability) and the revision-4 changes.
+  AC003-AC009 should be read as passing for the revision they were observed against, with a re-run pending.
+- `evidence/final-status.txt` and `evidence/environment.txt` describe the original run only.
+
 ## Retention and disposal record
 
 - Retain: `README.md`, this evidence log, `FINDINGS.md`, `SOURCE-SNAPSHOT.md`, `TERMINAL-WALKTHROUGH.md`, `evidence/`,
@@ -167,6 +227,8 @@ Original V1-V6 evidence is unchanged. Revision 2 sources, build logs, headless o
 - Retain for comparison/final selection: issue #118 owners can inspect the evidence without adopting the code.
 - Discard from production consideration: all `UiModel`, `TerminalRunner` and `HeadlessSelfCheck` code; no production
   interfaces, adapters, game screens or solution references were changed.
-- Not executed: push, pull request, merge, branch deletion, worktree deletion, issue comment or issue state change.
+- Branch and worktree are kept. The branch was pushed and pull request #3 was opened by the user; no merge, branch
+  deletion, worktree deletion, issue comment or issue state change has been performed.
 - `GameEngineAdapter` submodule was not initialised or modified.
-- Final git status is in `evidence/final-status.txt`: only `prototypes/` is untracked and no tracked file changed.
+- `bin/` and `obj/` output was committed in `f8ba960` and removed in `b4650f7`; both are now ignored.
+- `evidence/final-status.txt` records the original run's git status (only `prototypes/` untracked) and is historical.
