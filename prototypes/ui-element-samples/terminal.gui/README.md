@@ -27,17 +27,17 @@ focus or shell cleanup.
 
 ## Tech stack
 
-- C# 10 projects targeting `net10.0`, pinned by `global.json` to installed SDK `10.0.404` with `latestPatch`
-  roll-forward.
+- C# projects targeting `net10.0`, pinned by `global.json` to installed SDK `10.0.404` with `latestPatch` roll-forward.
 - Terminal.Gui `2.6.0` from nuget.org in `TerminalRunner` only.
 - Herdr workspace `w1H`, tab `w1H:t1`, agent pane `w1H:p1`, terminal pane `w1H:p4`. An earlier narrow pane `w1H:p3` was
   closed after the first failed run.
-- Source revision `3e35c54e63016a0f344f6b5851689b29133f7535` on local branch `prototype/60/tui-elements`.
+- Base revision `3e35c54e63016a0f344f6b5851689b29133f7535`; the prototype source is committed on branch
+  `prototype/60/tui-elements` (see [SOURCE-SNAPSHOT.md](SOURCE-SNAPSHOT.md) for the tested commit and file hashes).
 
 ## How to run
 
-Run all commands from `prototypes/ui-element-samples/terminal.gui`. The terminal runner needs an interactive terminal; use a Herdr pane or
-another real terminal.
+Run all commands from `prototypes/ui-element-samples/terminal.gui`. The terminal runner needs an interactive terminal;
+use a Herdr pane or another real terminal.
 
 ```bash
 dotnet --version
@@ -66,6 +66,12 @@ retained at `evidence/headless-selfcheck-first-run.log`.
 Revision 2 adds wheel, tab-focus, padding and P-visibility fixes. Its headless result is pass, 15 pass, 0 fail, 3 not
 run; real-terminal details are in [evidence/revision-2/RESULTS.md](evidence/revision-2/RESULTS.md).
 
+Revision 3 adds a two-step P transition, modal close fixes and modal tab blocking. The headless result at the committed
+source (re-run 2026-12-08) is pass, 18 pass, 0 fail, 9 not run; terminal captures are under `evidence/revision-3/`.
+Revision 4 (keyboard focus and button activation) has no committed terminal captures. See
+[Currency of the evidence](EVIDENCE.md#currency-of-the-evidence): the real-terminal checks have not been re-run against
+the committed source.
+
 ## Keep / discard status
 
 - **Status**: discard — answers the bounded candidate question and is disposable.
@@ -75,19 +81,21 @@ run; real-terminal details are in [evidence/revision-2/RESULTS.md](evidence/revi
   `prototypes/ui-element-samples/terminal.gui/`.
 - **Discarded**: no production interfaces, adapters, game screens or solution wiring were added; the experimental code
   stays local on `prototype/60/tui-elements`.
-- **Not performed**: no push, pull request, merge, branch deletion, worktree deletion, issue comment or issue state
-  change.
+- **Not performed**: no merge, branch deletion, worktree deletion, issue comment or issue state change. The branch was
+  pushed and pull request #3 opened by the user.
 
 ## Branch
 
-`prototype/60/tui-elements` — kept local. No push, pull request or deletion was performed.
+`prototype/60/tui-elements` — pushed to `origin`; pull request #3 targets `main`. The experiment is not merged and the
+branch and worktree have not been deleted.
 
 ## Evidence and findings
 
-- [EVIDENCE.md](EVIDENCE.md) — AC001-AC014 map, V1-V6 results and environment.
+- [EVIDENCE.md](EVIDENCE.md) — AC001-AC014 map, V1-V6 results, revisions 3 and 4, and the currency of the evidence.
 - [FINDINGS.md](FINDINGS.md) — integration costs, limitations and open questions.
 - [USER-REVIEW-ISSUES.md](USER-REVIEW-ISSUES.md) — causes and classifications for the five review findings.
 - [MOUSE-REPLAY.md](MOUSE-REPLAY.md) — direct wheel and Beta-tab click replay with the debug log.
 - [Revision 2 results](evidence/revision-2/RESULTS.md) — revised build, headless and terminal checks.
+- `evidence/revision-3/` — revision-3 build, headless log and terminal captures (no results summary file).
 - [SOURCE-SNAPSHOT.md](SOURCE-SNAPSHOT.md) — retained source file hashes and revision.
 - [TERMINAL-WALKTHROUGH.md](TERMINAL-WALKTHROUGH.md) — reproducible real-terminal steps and pane IDs.

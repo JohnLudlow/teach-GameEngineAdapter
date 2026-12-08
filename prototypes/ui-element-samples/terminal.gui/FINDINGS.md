@@ -105,6 +105,17 @@ rights, `Tabs.TabSpacing` is 2, and italic hover styling is disabled on shown co
 The original exception evidence is preserved. The help text is split and the event line filters idle/progress events, so
 `P mixed->checked` stays visible. These are prototype fixes, not final-library acceptance.
 
+## Revisions 3 and 4
+
+Revision 3 (evidence under `evidence/revision-3/`) made the programmatic Mixed to Checked change a visible two-step
+transition, fixed dialog remnants after closing the modal by positioning the dialog, and added a headless check that the
+modal blocks tab selection. Revision 4 (see [USER-REVIEW-ISSUES.md](USER-REVIEW-ISSUES.md)) found that native focus
+never reached the form controls because their container was not focusable, that `Tab` cycles within a group while `F6`
+moves between groups, and that Terminal.Gui 2.6.0 buttons raise `Accepted` rather than `Activated`. Those are further
+integration costs for the glue list above. Revision 4 has no committed terminal captures, and the committed source sets
+`Tabs.TabSpacing = 0`, which differs from the revision-2 description; see
+[EVIDENCE.md](EVIDENCE.md#currency-of-the-evidence).
+
 ## Open questions for owners
 
 - **#116 layout/contracts**: confirm that `Tabs` is an acceptable representation of the agreed tabs control and decide
@@ -119,5 +130,6 @@ The original exception evidence is preserved. The help text is split and the eve
 ## Disposition
 
 The code is throwaway and should not be merged into production. Retain the reproducible scenarios, source snapshot,
-README, evidence captures and this findings document under `prototypes/ui-element-samples/terminal.gui/` on the local branch for the named
-owners. No push, pull request, merge or deletion was performed.
+README, evidence captures and this findings document under `prototypes/ui-element-samples/terminal.gui/` on branch
+`prototype/60/tui-elements` for the named owners. The branch was pushed and pull request #3 opened by the user; nothing
+has been merged or deleted.
