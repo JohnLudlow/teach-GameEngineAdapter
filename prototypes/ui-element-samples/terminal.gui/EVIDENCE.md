@@ -147,8 +147,8 @@ origins. These are covered only by the headless checks and are not claimed as na
 | AC009 | PASS | Terminal `terminal/16-shell-usability.txt`, checked separately after alternate-screen exit. |
 | AC010 | PASS | `HeadlessSelfCheck.csproj` has no Terminal.Gui package; `headless-selfcheck.log` lists inputs, expected, actual and result. |
 | AC011 | PASS | This log plus `environment.txt`, package logs and captured commands, inputs and outputs. |
-| AC012 | USER REVIEWED | User reviewed the revision-4 feedback on 2026-12-08 and recorded dispositions in [USER-REVIEW-ISSUES.md](USER-REVIEW-ISSUES.md#dispositions-user-2026-12-08); no issue comment or state change has been made yet. |
-| AC013 | NOT RUN | Findings are reported back to the parent agent only, as instructed; no GitHub handoff/comment was posted. |
+| AC012 | USER REVIEWED | User reviewed the revision-4 feedback on 2026-12-08 and recorded dispositions in [USER-REVIEW-ISSUES.md](USER-REVIEW-ISSUES.md#dispositions-user-2026-12-08). |
+| AC013 | HANDED OFF | Handoff comments posted 2026-12-08 on GameEngineAdapter [#116](https://github.com/JohnLudlow/GameEngineAdapter/issues/116#issuecomment-7534614913), [#117](https://github.com/JohnLudlow/GameEngineAdapter/issues/117#issuecomment-7534615386), [#118](https://github.com/JohnLudlow/GameEngineAdapter/issues/118#issuecomment-7534615778) and [#49](https://github.com/JohnLudlow/GameEngineAdapter/issues/49#issuecomment-7534616194), plus a summary on [#60](https://github.com/JohnLudlow/GameEngineAdapter/issues/60#issuecomment-7534626221). No production completion, library acceptance or delivery gate is claimed. |
 | AC014 | PASS | Retention record below; branch and worktree kept, no push, PR, merge or deletion. |
 
 ## Revision 2 evidence
@@ -230,7 +230,8 @@ captures, so those captures do not demonstrate the committed source; the re-run 
 - Discard from production consideration: all `UiModel`, `TerminalRunner` and `HeadlessSelfCheck` code; no production
   interfaces, adapters, game screens or solution references were changed.
 - Branch and worktree are kept. The branch was pushed and pull request #3 was opened by the user; no merge, branch
-  deletion, worktree deletion, issue comment or issue state change has been performed.
+  deletion or worktree deletion has been performed. Handoff comments were posted on #116, #117, #118, #49 and #60 on
+  2026-12-08; the #60 body, acceptance checkboxes and issue state are unchanged.
 - `GameEngineAdapter` submodule was not initialised or modified.
 - `bin/` and `obj/` output was committed in `f8ba960` and removed in `b4650f7`; both are now ignored.
 - `evidence/final-status.txt` records the original run's git status (only `prototypes/` untracked) and is historical.
