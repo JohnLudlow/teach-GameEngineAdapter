@@ -81,8 +81,8 @@ the committed source.
   `prototypes/ui-element-samples/terminal.gui/`.
 - **Discarded**: no production interfaces, adapters, game screens or solution wiring were added; the experimental code
   stays local on `prototype/60/tui-elements`.
-- **Not performed**: no merge, branch deletion, worktree deletion, issue comment or issue state change. The branch was
-  pushed and pull request #3 opened by the user.
+- **Not performed**: no merge, branch deletion, worktree deletion or issue state change. Handoff comments were posted
+  on #116, #117, #118, #49 and #60 on 2026-12-08. The branch was pushed and pull request #3 opened by the user.
 
 ## Branch
 
