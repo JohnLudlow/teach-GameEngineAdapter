@@ -1,0 +1,41 @@
+┌┤Terminal.Gui 2.6.0 candidate — fake model├─────────────────────────────────┐
+│ focus=btnAction tab=tabBeta sel=2:Gamma chk=Checked idle=76                │
+│╭┤panelMain — scroll viewport 54x14 / content 90x32├╮                       │
+│││ Status: ready [rev2]                            ▲│                       │
+│││                                                 ░│                       │
+│││ ███████████████████████████                     ░│                       │
+│││                                                 ░│                       │
+│││                                                 █│                       │
+│││ Alpha (rev2)                                    █│                       │
+│││ Beta                                            █│                       │
+│││ Gamma                                           █│                       │
+││╰─────────────────────────────────────────────────█│                       │
+││                                                  █│                       │
+││ ⟦ Exit ⟧▖                                        █│                       │
+││ ▝▀▀▀▀▀▀▀▘                                        █│                       │
+││╭─────╭────╮                                      █│                       │
+│││Alpha│Beta│                                      █│                       │
+││├─────╯    ╰──────────────────────────────────────█│                       │
+│││                                                 █│                       │
+│││ Tab Beta content                                █│                       │
+│││                                                 █│                       │
+││╰─────────────────────────────────────────────────█│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││                                                  █│                       │
+││  BOTTOM-ROW: vertical scroll target              █│                       │
+││                                                  █│                       │
+││                                                  ▼│                       │
+││◄██████████████████████████░░░░░░░░░░░░░░░░░░░░░░► │                       │
+│╰───────────────────────────────────────────────────╯        ┏┥MODAL — underlying controls blocked┝━━━━━━━━━━━━━━━━┓
+│LAST #295 [Programmatic] Progress progressIndeterminate 3->4 ┃                                                     ┃
+│Tab focus Enter activate B tab H/J/K/L scroll S select T togg┃ Try Tab/Enter/S: underlying controls stay blocked.  ┃
+│scroll=0,18/36,18 det=60% ind=4 modal=none side=none         ┃                                                     ┃
+└─────────────────────────────────────────────────────────────┃                                                     ┃
+                                                              ┃                                   ⟦► Close modal ◄⟧▖┃
+                                                              ┃                                   ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘┃
+                                                              ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛

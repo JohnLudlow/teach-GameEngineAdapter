@@ -1,0 +1,21 @@
+UTC 2026-12-07T12:00:19Z
+$ git status --short --branch
+## prototype/60/tui-elements...origin/prototype/60/tui-elements
+?? prototypes/
+$ git rev-parse HEAD
+3e35c54e63016a0f344f6b5851689b29133f7535
+$ dotnet --version (from prototypes/ui-elements)
+10.0.404
+$ dotnet --list-sdks
+10.0.400 [C:\Program Files\dotnet\sdk]
+10.0.404 [C:\Program Files\dotnet\sdk]
+11.0.100 [C:\Program Files\dotnet\sdk]
+$ dotnet list HeadlessSelfCheck package --include-transitive
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+Project 'HeadlessSelfCheck' has the following package references
+   [net10.0]: No packages were found for this framework.
+$ herdr pane layout --pane w1H:p4
+{"id":"cli:pane:layout","result":{"layout":{"area":{"height":77,"width":280,"x":0,"y":0},"focused_pane_id":"w1H:p1","panes":[{"focused":true,"pane_id":"w1H:p1","rect":{"height":77,"width":98,"x":0,"y":0}},{"focused":false,"pane_id":"w1H:p4","rect":{"height":77,"width":182,"x":98,"y":0}}],"splits":[{"direction":"right","id":"split_0_root","ratio":0.35,"rect":{"height":77,"width":280,"x":0,"y":0}}],"tab_id":"w1H:t1","workspace_id":"w1H","zoomed":false},"type":"pane_layout"}}
+$ herdr pane process-info --pane w1H:p4
+unknown option: w1H:p4

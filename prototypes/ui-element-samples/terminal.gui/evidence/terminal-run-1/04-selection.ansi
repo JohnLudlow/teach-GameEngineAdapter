@@ -1,0 +1,38 @@
+┌┤Terminal.Gui 2.6.0 candidate — fake model├──────────────────────────────┐
+│ focus=btnAction tab=tabAlpha sel=2:Gamma chk=Unchecked idle=20          │
+│╭┤[0m[38;2;40;44;52m[48;2;220;223;228mpanelMain — scroll viewport 54x14 / content 90x[0m├╮                      │
+││╭┤groupForm — horizontal row + vertical stack├──▲│                      │
+│││ ⟦ Action ⟧☐ Enabled     ⟦ Change content ⟧[0m[38;2;0;0;0m▖[0m   [0m[4m█[0m│                      │
+│││                                               [0m[4m█[0m│                      │
+│││ Status: ready                                 [0m[4m█[0m│                      │
+│││                                               [0m[4m█[0m│                      │
+│││                                               [0m[4m█[0m│                      │
+│││                                               [0m[4m█[0m│                      │
+│││                                               [0m[4m█[0m│                      │
+│││ Alpha                                         [0m[4m█[0m│                      │
+│││ Beta                                          [0m[4m█[0m│                      │
+│││ [0m[1m[38;2;0;0;0m[48;2;163;171;184mGamma                                         [0m[4m█[0m│                      │
+││╰───────────────────────────────────────────────[0m[4m█[0m│                      │
+││                                                [0m[4m█[0m│                      │
+││ ⟦ Exit ⟧[0m[38;2;0;0;0m▖[0m                                      [0m[4m█[0m│                      │
+││ [0m[38;2;0;0;0m▝▀▀▀▀▀▀▀▘[0m                                      [0m[4m█[0m│                      │
+││╭─────╮────╮                                    [0m[4m█[0m│                      │
+│││Alpha│Beta│                                    [0m[4m█[0m│                      │
+│││     ╰────┴────────────────────────────────────[0m[4m█[0m│                      │
+│││                                               [0m[4m█[0m│                      │
+│││ Tab Alpha content                             [0m[4m█[0m│                      │
+│││                                               [0m[4m█[0m│                      │
+││╰───────────────────────────────────────────────[0m[4m█[0m│                      │
+││                                                [0m[4m█[0m│                      │
+││                                                [0m[4m█[0m│                      │
+││                                                [0m[4m█[0m│                      │
+││                                                ░│                      │
+││                                                ░│                      │
+││                                                ░│                      │
+││                                                ▼│                      │
+││◄[0m[4m████████████████████████[0m░░░░░░░░░░░░░░░░░░░░░░► │                      │
+│╰─────────────────────────────────────────────────╯                      │
+│LAST #42 [Programmatic] Progress progressIndeterminate 3->4 - Indetermina│
+│Tab focus Enter activate H/J/K/L scroll S select T toggle P programmatic │
+│scroll=0,0/36,18 det=0% ind=4 modal=none side=none                       │
+└─────────────────────────────────────────────────────────────────────────┘

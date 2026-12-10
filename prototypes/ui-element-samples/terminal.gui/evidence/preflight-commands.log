@@ -1,0 +1,74 @@
+UTC 2026-12-07T11:45:53Z
+$ dotnet --version
+10.0.404
+$ dotnet restore TerminalRunner/TerminalRunner.csproj
+  Determining projects to restore...
+  Restored C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements\UiModel\UiModel.csproj (in 84 ms).
+  Restored C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements\TerminalRunner\TerminalRunner.csproj (in 3.17 sec).
+$ dotnet restore HeadlessSelfCheck/HeadlessSelfCheck.csproj
+  Determining projects to restore...
+  Restored C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements\HeadlessSelfCheck\HeadlessSelfCheck.csproj (in 128 ms).
+  1 of 2 projects are up-to-date for restore.
+$ dotnet build UiModel/UiModel.csproj -c Release --no-restore
+  UiModel -> C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements\UiModel\bin\Release\net10.0\UiModel.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.01
+$ dotnet build TerminalRunner/TerminalRunner.csproj -c Release --no-restore
+  UiModel -> C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements\UiModel\bin\Release\net10.0\UiModel.dll
+  TerminalRunner -> C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements\TerminalRunner\bin\Release\net10.0\TerminalRunner.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.99
+$ dotnet build HeadlessSelfCheck/HeadlessSelfCheck.csproj -c Release --no-restore
+  UiModel -> C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements\UiModel\bin\Release\net10.0\UiModel.dll
+  HeadlessSelfCheck -> C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements\HeadlessSelfCheck\bin\Release\net10.0\HeadlessSelfCheck.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.29
+$ dotnet list TerminalRunner/TerminalRunner.csproj package --include-transitive
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+Project 'TerminalRunner' has the following package references
+   [net10.0]: 
+   Top-level Package      Requested   Resolved
+   > Terminal.Gui         2.6.0       2.6.0   
+
+   Transitive Package                                           Resolved
+   > ColorHelper                                                1.8.1   
+   > JetBrains.Annotations                                      2026.2.0
+   > Markdig                                                    1.4.2   
+   > Microsoft.Extensions.Configuration                         11.0.0  
+   > Microsoft.Extensions.Configuration.Abstractions            11.0.0  
+   > Microsoft.Extensions.Configuration.Binder                  11.0.0  
+   > Microsoft.Extensions.Configuration.FileExtensions          11.0.0  
+   > Microsoft.Extensions.Configuration.Json                    11.0.0  
+   > Microsoft.Extensions.DependencyInjection.Abstractions      11.0.0  
+   > Microsoft.Extensions.FileProviders.Abstractions            11.0.0  
+   > Microsoft.Extensions.FileProviders.Physical                11.0.0  
+   > Microsoft.Extensions.FileSystemGlobbing                    11.0.0  
+   > Microsoft.Extensions.Logging.Abstractions                  11.0.0  
+   > Microsoft.Extensions.Options                               11.0.0  
+   > Microsoft.Extensions.Primitives                            11.0.0  
+   > Onigwrap                                                   1.0.11  
+   > System.Diagnostics.DiagnosticSource                        11.0.0  
+   > System.IO.Abstractions                                     23.0.1  
+   > System.IO.Pipelines                                        11.0.0  
+   > System.Text.Encodings.Web                                  11.0.0  
+   > System.Text.Json                                           11.0.0  
+   > TestableIO.System.IO.Abstractions                          23.0.1  
+   > TestableIO.System.IO.Abstractions.Wrappers                 23.0.1  
+   > Testably.Abstractions.FileSystem.Interface                 11.0.0  
+   > TextMateSharp                                              2.0.5   
+   > TextMateSharp.Grammars                                     2.0.5   
+   > Wcwidth                                                    5.0.2   
+

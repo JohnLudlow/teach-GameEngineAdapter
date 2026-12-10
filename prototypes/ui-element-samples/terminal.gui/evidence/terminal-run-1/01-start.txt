@@ -1,0 +1,38 @@
+┌┤Terminal.Gui 2.6.0 candidate — fake model├──────────────────────────────┐
+│ focus=btnAction | tab=tabAlpha | selection=0:Alpha | check=Unchecked |  │
+│╭┤panelMain — scroll viewport 54x14 / content 90x├╮                      │
+││╭┤groupForm — horizontal row + vertical stack├──▲│                      │
+│││ ⟦ Action ⟧☐ Enabled     ⟦ Change content ⟧▖   █│                      │
+│││                                               █│                      │
+│││ Status: ready                                 █│                      │
+│││                                               █│                      │
+│││ █████████████                                 █│                      │
+│││                                               █│                      │
+│││                                               █│                      │
+│││ Alpha                                         █│                      │
+│││ Beta                                          █│                      │
+│││ Gamma                                         █│                      │
+││╰───────────────────────────────────────────────█│                      │
+││                                                █│                      │
+││ ⟦ Exit ⟧▖                                      █│                      │
+││ ▝▀▀▀▀▀▀▀▘                                      █│                      │
+││╭─────╮────╮                                    █│                      │
+│││Alpha│Beta│                                    █│                      │
+│││     ╰────┴────────────────────────────────────█│                      │
+│││                                               █│                      │
+│││ Tab Alpha content                             █│                      │
+│││                                               █│                      │
+││╰───────────────────────────────────────────────█│                      │
+││                                                █│                      │
+││                                                █│                      │
+││                                                █│                      │
+││                                                ░│                      │
+││                                                ░│                      │
+││                                                ░│                      │
+││                                                ▼│                      │
+││◄████████████████████████░░░░░░░░░░░░░░░░░░░░░░► │                      │
+│╰─────────────────────────────────────────────────╯                      │
+│LAST #6: [Programmatic] Progress progressIndeterminate 2->3 — Indetermina│
+│Keys: Tab focus | Enter activate | H/J/K/L scroll | S select | T check | │
+│scroll=0,0 of max 36,18 | determinate=30% | indeterminate offset=3 | moda│
+└─────────────────────────────────────────────────────────────────────────┘
