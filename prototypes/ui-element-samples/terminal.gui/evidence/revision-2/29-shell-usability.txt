@@ -1,0 +1,11 @@
+- Set-Location 'C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements'; dotnet TerminalRunner\bin\Release\net10.0\TerminalRunner.dll
+- Write-Output 'R2_SHELL_USABLE'; Get-Location
+R2_SHELL_USABLE
+
+Path
+----
+C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototype…
+
+╭─  C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\prototypes\ui-elements-------------------------------------------------- 13:11:36   7
+|  10.0.400  prototype/60/tui-elements@ ≡  ?1
+╰

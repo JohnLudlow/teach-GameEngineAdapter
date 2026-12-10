@@ -1,0 +1,7 @@
+- Set-Location 'C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-ele
+ments\prototypes\ui-elements'; dotnet TerminalRunner\bin\Release\net10.0\TerminalRunn
+er.dll
+╭─  C:\src\.herdr\worktrees\teach-GameEngineAdapter\prototype-60-tui-elements\proto
+types\ui-elements 2m 32.997s-------------------------------------- 13:11:34   7
+|  10.0.400  prototype/60/tui-elements@ ≡  ?1
+╰
