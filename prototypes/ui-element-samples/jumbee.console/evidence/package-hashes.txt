@@ -1,0 +1,2 @@
+c86a378e7f8aa7f581e2475baef4ce33bd9c59d6f84f4cd90292ab5083ca56c1 *evidence/jumbee.console.0.2.1.nupkg
+181ecda03df2e062b2dba1dcb6023c826f853a693f89a27d84dc980ccea565ce *evidence/ntokenizers.6.1.1.nupkg

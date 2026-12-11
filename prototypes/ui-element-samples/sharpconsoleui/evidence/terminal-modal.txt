@@ -1,0 +1,64 @@
+TerminalRunner                                                                                                                                                                    23:14:50
+
+
+
+
+
+
+
+
+
+
+
+                                                 ┌─| #126 SharpConsoleUI 2.11.1 — native controls |────────────────────────────[_][+][X]┐
+                                                 │Tab / Shift+Tab native focus; arrows native list/tabs; mouse native                   │
+                                                 │F2 modal  F3 non-modal  F4 change  F5 mixed  F6 checked                               │
+                                                 │H/J/K/L scroll  F10 exit. Scroll panel also accepts native wheel.                     │
+                                                 │ange content                                                                         ▲│
+                                                 │ms                                                                                   ││
+                                                 │ha (rev2)                                                                            █│
+                                                 │a                                                                                    █│
+                                                 │ma                                                                                   ││
+                                                 │ta                                                                                   ││
+                                                 │ilon                                                                                 ││
+                                                 │ 00: ............................................................................... ││
+                                                 │ 01: ............................................................................... ││
+                                                 │ 02: ............................................................................... ││
+                                                 │ 03: ............................................................................... ▼│
+                                                 │◄──▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬╔═| Modal: underlying input blocked |═[_][+][X]╗────────────────►  │
+                                                 │ Alpha │ Beta ─────║Close restores saved model focus.             ║                   │
+                                                 │Alpha page: retaine║Native window owns focus independently.       ║                   │
+                                                 │                   ║ Close                                        ║                   │
+                                                 │                   ║                                              ║                   │
+                                                 │                   ║                                              ║                   │
+                                                 │━━━━━━━━━━━━━━━━━━━║                                              ║━━━━━━━━━━━━━━━━━━━│
+                                                 │━━━━━━━━━━━━━━━━━━━║                                              ║━━━━━━━━━━━━━━━━━━━│
+                                                 │ Open modal        ║                                              ║                   │
+                                                 │ Open non-modal    ╚══════════════════════════════════════════════◢                   │
+                                                 │ Exit                                                                                 │
+                                                 │Native focus:  / model: btnAction                                                     │
+                                                 │Tab=tabAlpha selection=0 scroll(native)=3,3                                           │
+                                                 │Idle tick 18 — no input received                                                      │
+                                                 │User: PanelOpened panelModal btnAction->panelModal                                    │
+                                                 │Modal panel opened                                                                    │
+                                                 │                                                                                      │
+                                                 │                                                                                      │
+                                                 │                                                                                      │
+                                                 │                                                                                      │
+                                                 │                                                                                      │
+                                                 │                                                                                      │
+                                                 │                                                                                      │
+                                                 │                                                                                      │
+                                                 └──────────────────────────────────────────────────────────────────────────────────────◢
+
+
+
+
+
+
+
+
+
+
+
+#126 Sh...trols | Modal: ...ocked

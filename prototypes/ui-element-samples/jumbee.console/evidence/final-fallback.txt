@@ -1,0 +1,34 @@
+ Jumbee 0.2.1 scene 4/4 | arrows pan +/- zoom | Esc quit
+
+ N/Ctrl+N next shapes/camera/clip/text | F fallback | R reset | Q quit
+
+
+
+
+
+
+
+           #########
+       #####       #####                       ##
+    ###                ####                    #####
+   ##                     ##                   #########
+ ##                        ##                  #############
+ #                          ##                 ################
+##                           ##                ####################
+#             World anchor: caf? ? ?           #######################
+#                             #                #######################
+##                           ##                ####################
+ #                          ##                 ################
+ ##                        ##                  #############
+   ##                     ##                   #########
+    ###                ####                    #####
+       #####       #####                       ##
+           #########
+
+
+
+
+
+
+
+ fixed viewport anchor | ASCII mono forced | glue 44.68ms write 0.11ms latency 12.58ms

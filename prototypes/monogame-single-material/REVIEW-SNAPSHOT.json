@@ -1,0 +1,15 @@
+{
+  "origin_worktree": "C:/src/git/gh/JohnLudlow/monogame-smoke-isolated",
+  "note": "Uncommitted review snapshot; builds and historic visual evidence retain their own source provenance. bin/obj excluded.",
+  "source_sha256": {
+    "MaterialSmoke.cs": "53232112fc1d31cdbec42c81b05db2b944fc28be69bffc5dbe25d38648260652",
+    "MonoGameSmoke.csproj": "88f670e806b92d8a02ac58cd47d775cc1643050c19304615445e8bad647d7ed9",
+    "Program.cs": "c8d0020a1c669eaa5461c27c68ee434c0ca566bc420048165c367565a11f844a",
+    "REVIEW-SNAPSHOT.json": "d8a4ddfbd7151ffc61ea4a6df0a1633b52ad47837baa47010b73f5ba72807e5e",
+    "SingleMaterialExample.cs": "9eed7d821f2d2053bcff4436d66199471c468390743bfab569d2483a18deb229",
+    "SingleMaterialPixelCheck.cs": "b354c94e65cbc9a010248b4fa8db9fbdfea16469a7d69ad39b13ba547e8fea5f",
+    "obj/Debug/net10.0/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs": "93d67476196ebfc80d1d7d8844b91146cfd678d105f5ce635eb900ca40610c9b",
+    "obj/Debug/net10.0/MonoGameSmoke.AssemblyInfo.cs": "09d826ea60674d6bc535d1f7f600c55c6d5fbf9a87f5fc6c09db9c568cc41f72",
+    "obj/Debug/net10.0/MonoGameSmoke.GlobalUsings.g.cs": "a3c6048bb4d922b1799a9977f84362a3787b68810cac67aa86ac3aa23295f227"
+  }
+}
