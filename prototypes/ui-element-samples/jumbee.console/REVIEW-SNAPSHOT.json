@@ -1,0 +1,25 @@
+{
+  "origin_worktree": "C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-127-jumbee-console",
+  "note": "Uncommitted review snapshot; builds and historic visual evidence retain their own source provenance. bin/obj excluded.",
+  "source_sha256": {
+    "global.json": "9cbb87231f2538fc7e1dc9f7f6d112c522db995c55a86583dc499be3fdf519f4",
+    "REVIEW-SNAPSHOT.json": "78836c86729b11048bd080aadd78ec934153451d1fbd4fa7a43536bd9c80b3f1",
+    "Scene.cs": "62be56f6bcbf6bd934a2dbbe6a53b7b25552368a5ecf8da6f5c8f07979cac528",
+    "evidence/Canvas.cs": "23e5f1d73f96286e400bc9a21caa813c36f7135a92a0c04de37028ea538ad55c",
+    "evidence/CanvasExample.cs": "4d2454e1eef624fed1810db83dffd6918c686ede043a00c76ca490a8f81c1d9b",
+    "evidence/CanvasShapes.cs": "02d9fff422d137499f068854e917f2620e3ef8647f04545b10180f7d932b1ed5",
+    "evidence/CanvasSymbols.cs": "94b9c7c2f713ed8a17058dc9e00833499b3b7e8a6d8f60ddfb7f7a510a966e9e",
+    "evidence/source-tree.json": "7904d5fed71e3a4150f79b07c7386e410187f2807b4853b3cb63661d73bbcfcf",
+    "evidence/UI.cs": "425d2196ccfad6d784fc4a01155dc8bac1808ecc8223b1a91de71a736e8d5c40",
+    "Runner/ApiInventory.cs": "119d5e56ce22e86a526f4883f2138e093d9c5c00228f2195196103434e4f49db",
+    "Runner/ControlsDemo.cs": "234dc5c026086dd5600c1a4c9debbe47e9908bce33f436d1f34bdf333f8c0fbb",
+    "Runner/Demo.cs": "cb978109265311cd32f54ca40254b8c56acfa2c21ca9131d5f5b3824f4912075",
+    "Runner/packages.lock.json": "675115504ed1b987c020d89dbf6a994ee1c74238c719b4055b5d6229f562bebb",
+    "Runner/Program.cs": "f0e45f9326c6aae02d0368991183eb9772612df673e6a756cc6c20aa02c994cf",
+    "Runner/Runner.csproj": "ef7bcd11741cf4135f1a4c15d0ba2999e27b033263403bb2aed8e258f04fdda3",
+    "SceneChecks/Program.cs": "08fd86c946822c27c76c340167585f519b00ece254683692b70e3079ee5d0a7f",
+    "SceneChecks/SceneChecks.csproj": "74e39673e45420f0722bacffa870d2baadeef1d1172c38d7fc7876f4f094b58d",
+    "evidence/readability/Button.cs": "4d08139f81042204a2a2edbac749251a0499dc5e402aea165c857e41768177a0",
+    "evidence/readability/Checkbox.cs": "1051d75e776c82eb1a254240592bf6b5a99d2875444955c8a0a75d8577a9976b"
+  }
+}

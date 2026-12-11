@@ -1,0 +1,4 @@
+SHARPCONSOLEUI_NORMAL_EXIT
+╭─  C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-126-sharpconsoleui/prototypes/ui-element-samples/sharpconsoleui 42.373s-----------------------------------23:16:18
+|  10.0.405  prototype/126/sharpconsoleui@ ≢  ?1
+╰
