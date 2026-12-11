@@ -1,0 +1,23 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+Project 'TerminalRunner' has the following package references
+   [net10.0]: 
+   Top-level Package      Requested   Resolved
+   > SharpConsoleUI       [2.11.1]    2.11.1  
+
+   Transitive Package                                           Resolved
+   > AngleSharp                                                 1.9.1   
+   > AngleSharp.Css                                             1.3.2   
+   > Markdig                                                    1.6.0   
+   > Microsoft.Extensions.DependencyInjection.Abstractions      8.0.2   
+   > Microsoft.Extensions.Logging.Abstractions                  8.0.3   
+   > Onigwrap                                                   1.0.11  
+   > Spectre.Console                                            0.55.2  
+   > Spectre.Console.Ansi                                       0.55.2  
+   > StbImageSharp                                              2.30.16 
+   > StbImageWriteSharp                                         1.16.7  
+   > StbTrueTypeSharp                                           1.26.13 
+   > TextMateSharp                                              2.0.5   
+   > TextMateSharp.Grammars                                     2.0.5   
+   > Wcwidth.Sources                                            4.0.1   
+

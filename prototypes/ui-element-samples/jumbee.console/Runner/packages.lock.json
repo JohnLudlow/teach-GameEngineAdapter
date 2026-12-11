@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "Jumbee.Console": {
+        "type": "Direct",
+        "requested": "[0.2.1, 0.2.1]",
+        "resolved": "0.2.1",
+        "contentHash": "TvYK0udVPI2D0zaDbK1OAp0qg7UuskDMkydcOFmn47hr2TUoZQB4QIa6qqf5pw0sz+3tXhnjKjvMCSK7gOYbEg==",
+        "dependencies": {
+          "NTokenizers": "6.1.1"
+        }
+      },
+      "NTokenizers": {
+        "type": "Transitive",
+        "resolved": "6.1.1",
+        "contentHash": "Qr6WVJ2/jF7uFiyU8cczNUrDGGQBiztIR/HX5k/UKtv7PA1MTYNTaDrc1oxkMZQKHiNy0gUq4R8a83OmV8qf3w=="
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "origin_worktree": "C:/src/git/gh/JohnLudlow/teach-stride-smoke",
+  "note": "Uncommitted review snapshot; builds and historic visual evidence retain their own source provenance. bin/obj excluded.",
+  "source_sha256": {
+    "global.json": "9cbb87231f2538fc7e1dc9f7f6d112c522db995c55a86583dc499be3fdf519f4",
+    "Program.cs": "067573632fe4602a8fbd7147df5381e1a289bbde403190644bce7be47502e6e0",
+    "REVIEW-SNAPSHOT.json": "0844d529a20d5c8166c5910dc24b88ed423f233e492d76d0f01b618fdd7a8d68",
+    "SmokeMeshMapper.cs": "34941c6aceaaa66eb461d5356da64ac1c8d171c72baec3ce897549682b506dcc",
+    "SmokeScene.cs": "cd181591425e25a00da9ebf68f07bf14477e70a0f24c2b05c48ceabdbb3ce696",
+    "StrideSmoke.csproj": "107544c6a97d2f5c238adc579943266612d681ad23e14840fdaf0a07ce738dd7",
+    "obj/Debug/net10.0/win-x64/.NETCoreApp,Version=v10.0.AssemblyAttributes.cs": "93d67476196ebfc80d1d7d8844b91146cfd678d105f5ce635eb900ca40610c9b",
+    "obj/Debug/net10.0/win-x64/StrideSmoke.AssemblyInfo.cs": "deb0b5740055c5968ab40ad59dcd982a5424de609d20a37b0669f8dcd5c7dad4",
+    "obj/Debug/net10.0/win-x64/StrideSmoke.GlobalUsings.g.cs": "a3c6048bb4d922b1799a9977f84362a3787b68810cac67aa86ac3aa23295f227"
+  }
+}
