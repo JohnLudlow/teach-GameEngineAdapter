@@ -8,7 +8,7 @@ Normal demo is left running in no-focus Herdr tab **Jumbee native UI #128 — re
 Canonical `UiModel` and `HeadlessSelfCheck` are copied byte-for-byte from sibling `terminal.gui`:
 [equality + hashes](evidence/canonical-copy-sha256.txt).
 
-![demo gif](./docs/jumbee-console-demo.gif)
+![demo gif](./docs/jumbee-console-native-ui-demo.gif)
 
 ## Run (from this directory)
 
