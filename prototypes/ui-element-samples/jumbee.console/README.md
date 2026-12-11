@@ -2,6 +2,8 @@
 
 Runnable, throwaway comparison sample for #97. No production references or submodule changes.
 
+![demo gif](./docs/jumbee-console-demo.gif)
+
 ## Run
 
 From this directory (the local `global.json` matters):
