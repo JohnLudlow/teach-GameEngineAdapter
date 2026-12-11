@@ -1,0 +1,3 @@
+MonoGame assembly: MonoGame.Framework, Version=3.8.5.0, Culture=neutral, PublicKeyToken=null
+Graphics profile: Reach
+PASS SingleMaterial_TextureTransformColorAlpha: all 4096 pixels verified; artifacts/single-material.png
