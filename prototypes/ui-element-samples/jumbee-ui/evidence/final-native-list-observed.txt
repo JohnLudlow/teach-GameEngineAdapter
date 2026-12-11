@@ -1,0 +1,32 @@
+Jumbee native UI / V1-V6 candidate | tick 38 | canvas glue 0.26ms write 13.83ms latency 39.18ms
+
+ panelMain / groupForm: native vertical viewport          GAME VIEWPORT / native Canvas
+                                                            ⡤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⢤
+     Action    [X] Enabled:on     Change content            ⡇                                                ⢸
+                                                            ⡇                                                ⢸
+                                                            ⡇                                                ⢸
+ Status: ready                                              ⡇                  ⢀⣠⠴⠒⠋⠉⠉⠙⠒⠦⣄⡀                  ⢸
+ Determinate                             ▊        80%       ⡇         ⢀⣀     ⢀⡴⠋          ⠙⢦⡀                ⢸
+ Indeterminate                                      ⠏       ⡇       ⢀⡞⠉⠈⠙⢆  ⢠⠋              ⠙⡄               ⢸
+ Alpha                                                ▇     ⡇       ⢸    ⢸ ⢠⠃                ⠘⡄              ⢸
+ Beta                                                       ⡇       ⠘⣆  ⢀⡼ ⡏   ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   ⢹              ⢸
+ Gamma                                                      ⡇        ⠈⠓⠒⠋ ⢸    ⠱⡀        ⢀⠎    ⡇             ⢸
+ Delta                                                      ⡇             ⢸     ⠱⡀       ⡎     ⡇             ⢸
+ Epsilon                                                    ⡇             ⢸      ⠱⡀     ⡜      ⡇             ⢸
+ Zeta                                                       ⡇             ⢸       ⢣    ⡰⠁      ⡇             ⢸
+  Alpha  Beta                                               ⡇              ⣇       ⢣  ⢰⠁      ⣸              ⢸
+ Tab Alpha: same logical controls                           ⡇              ⠘⡄       ⢣⢠⠃      ⢠⠃              ⢸
+                                                            ⡇               ⠘⣄       ⠃      ⣠⠃               ⢸
+Non-modal CLOSED (side action blocked by adapter)           ⡇                ⠈⠳⣄          ⣠⠞⠁                ⢸
+  Side action                                               ⡇                  ⠈⠙⠲⠤⣄⣀⣀⣠⠤⠖⠋⠁                  ⢸
+                                                            ⡇                                                ⢸
+                                                            ⡇                                                ⢸
+Panel actions (also M/N/Esc hotkeys)                        ⡇                                                ⢸
+     Modal              Side           Close side           ⠓⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠒⠚
+                                                          frames 190 glue 0.26ms
+
+[User] Selection listItems: Alpha -> Beta Single selection
+focus=listItems tab=tabAlpha selection=1 check=Checked scroll=(0, 0) modal=none
+Tab/Enter native | A action S select T toggle P Mixed->Checked C content B tabs
+M modal N side Esc close | H/J/K/L logical scroll (horizontal model-only) Q exit
+Native UI + native Canvas: one Jumbee input/cursor/frame owner; no second render loop

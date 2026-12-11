@@ -1,0 +1,9 @@
+- dotnet run --project Runner -c Release --no-build
+JUMBEE_EXIT_CLEAN updates=124 meanGlueMs=52.366 maxGlueMs=220.103 canvas=36x100 writeMs=0.074 latencyMs=26.659
+- dotnet run --project Runner -c Release --no-build
+JUMBEE_EXIT_CLEAN updates=276 meanGlueMs=44.534 maxGlueMs=198.201 canvas=100x36 writeMs=0.110 latencyMs=12.541
+- Write-Output JUMBEE_SHELL_USABLE
+JUMBEE_SHELL_USABLE
+╭─  C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-127-jumbee-console/prototypes/ui-element-samples/jumbee.console---------------------------------------------23:17:04
+|  10.0.405  prototype/127/jumbee-console@ ≢  ?1
+╰

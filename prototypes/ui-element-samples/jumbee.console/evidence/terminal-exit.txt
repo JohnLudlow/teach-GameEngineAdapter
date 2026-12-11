@@ -1,0 +1,17 @@
+- cd C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-127-jumbee-console/prototypes/ui-element-samples/jumbee.console; dotnet run --project Runner -c Release --no-build
+JUMBEE_EXIT_CLEAN updates=188 meanGlueMs=15.212 maxGlueMs=56.649
+╭─  C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-127-jumbee-console/prototypes/ui-element-samples/jumbee.console 24.325s------------------------------------23:12:58- ^Qecho JUMBEE_SHELL_USABLE
+echo: The term 'echo' is not recognized as a name of a cmdlet, function, script file, or executable program.
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+
+[General Feedback]
+  The most similar commands are:
+    ➤ echo
+
+- dotnet run --project Runner -c Release --no-build
+JUMBEE_EXIT_CLEAN updates=429 meanGlueMs=72.516 maxGlueMs=252.503
+- Write-Output JUMBEE_SHELL_USABLE
+JUMBEE_SHELL_USABLE
+╭─  C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-127-jumbee-console/prototypes/ui-element-samples/jumbee.console--------------------------------------------23:15:03
+|  10.0.405  prototype/127/jumbee-console@ ≢  ?1
+╰

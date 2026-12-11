@@ -1,0 +1,5 @@
+- dotnet run --project Runner -c Release --no-build -- --controls
+CONTROLS_EXIT count=1
+╭─  C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-127-jumbee-console/prototypes/ui-element-samples/jumbee.console 4.632s------------------------------------23:17:54
+|  10.0.405  prototype/127/jumbee-console@ ≢  ?1
+╰
