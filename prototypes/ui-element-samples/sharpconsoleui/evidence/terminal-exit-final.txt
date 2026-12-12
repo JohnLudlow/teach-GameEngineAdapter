@@ -1,0 +1,9 @@
+SHARPCONSOLEUI_NORMAL_EXIT
+╭─  C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-126-sharpconsoleui/prototypes/ui-element-samples/sharpconsoleui 57.238s-----------------------------------23:15:29
+|  10.0.405  prototype/126/sharpconsoleui@ ≢  ?1
+╰Write-Output
+<-/4>                                                                                   <History(4)>
+> Write-Output SHELL_REUSABLE                                                              [History]
+> Write-Output 'RERUN-SHELL-OK'; Get-Location                                              [History]
+> …net10.0/MonoGameSmoke.dll > runtime.log 2>&1; Write-Output "runtime exit=$LASTEXITCODE" [History]
+> Get-ChildItem -Recurse -File | Get-Content | Out-String | Write-Output                   [History]

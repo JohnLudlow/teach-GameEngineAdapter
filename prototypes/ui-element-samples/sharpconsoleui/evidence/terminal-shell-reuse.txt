@@ -1,0 +1,6 @@
+SHARPCONSOLEUI_NORMAL_EXIT
+- Write-Output VERIFIED_SHELL_REUSE
+VERIFIED_SHELL_REUSE
+╭─  C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-126-sharpconsoleui/prototypes/ui-element-samples/sharpconsoleui--------------------------------------------23:16:21
+|  10.0.405  prototype/126/sharpconsoleui@ ≢  ?1
+╰

@@ -9,6 +9,24 @@ status: "discard"
 A time-boxed, throwaway prototype for GitHub issue JohnLudlow/GameEngineAdapter#60. It evaluates provisional
 Terminal.Gui 2.6.0 against the accepted V1-V6 UI interactions. It does not select a final UI library.
 
+## Retention and reading guide
+
+The source is retained as a teaching/reference experiment, not promoted to production. “Discard” in the original
+experiment metadata means the implementation is disposable; it does not mean delete the source or its evidence.
+Historical run/branch notes below are provenance, not instructions to recreate those sessions.
+
+Read the sample in this order:
+
+1. `UiModel/ModelTypes.cs`: engine-neutral values and event vocabulary.
+2. `UiModel/UiState.cs` and `UiModel/UiClient.cs`: state and client transitions.
+3. `HeadlessSelfCheck/Program.cs`: executable scenarios without a terminal.
+4. `TerminalRunner/Program.cs`: native controls, input/event mapping and model sync.
+5. `FINDINGS.md` and `USER-REVIEW-ISSUES.md`: why the adapter glue exists and its limits.
+
+The native runner is the historical comparison baseline. Its large composition file has not been structurally rewritten
+in this review; do not mistake its organization for a recommended production adapter design. SharpConsoleUI uses the
+same model so client behaviour can be compared without changing this baseline.
+
 ## Objective
 
 Can provisional Terminal.Gui 2.6.0 support the accepted V1-V6 UI interactions through a disposable engine-neutral
@@ -88,6 +106,17 @@ the committed source.
 
 `prototype/60/tui-elements` — pushed to `origin`; pull request #3 targets `main`. The experiment is not merged and the
 branch and worktree have not been deleted.
+
+## Retained captures and user recording
+
+No screenshot image or video is retained in this checkout for Terminal.Gui. The
+[start capture](evidence/terminal/01-start.ansi) and [modal capture](evidence/terminal/12-modal-open.ansi) are ANSI
+terminal records, not images. See [evidence currency](EVIDENCE.md#currency-of-the-evidence) before attributing a capture
+to a source revision.
+
+The normal terminal command above stays open until F10. User recordings can show idle progress, scrolling, tabs and
+modal focus recovery. Record the tested source/build and add actual video/GIF issue-attachment URLs to the evidence
+record once supplied. No recording or graphical screenshot is claimed by this README.
 
 ## Evidence and findings
 
