@@ -1,0 +1,8 @@
+PASS PolygonInteriorAndExterior
+PASS FillKeepsOnlyInteriorSamples
+PASS QuarterTurnPreservesLength
+PASS ShapesHaveFillAndOutlinePairs
+PASS AspectAndZoomSpans
+PASS VisibleRuneFallback
+PASS SubmissionOrderScene
+7 terminal-free scene checks passed; no terminal rendering claimed.

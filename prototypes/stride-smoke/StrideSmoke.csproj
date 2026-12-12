@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Stride.Engine" Version="4.4.3" />
+    <PackageReference Include="Stride.AssetCompiler" Version="4.4.3" IncludeAssets="build;buildTransitive" />
+    <Compile Include="../../GameEngineAdapter/src/GameEngineAdapter.Core/CameraDescriptor.cs" Link="Contracts/CameraDescriptor.cs" />
+    <Compile Include="../../GameEngineAdapter/src/GameEngineAdapter.Core/MeshDrawDto.cs" Link="Contracts/MeshDrawDto.cs" />
+    <Compile Include="../../GameEngineAdapter/src/GameEngineAdapter.Core/MaterialDto.cs" Link="Contracts/MaterialDto.cs" />
+    <Compile Include="../../GameEngineAdapter/src/GameEngineAdapter.Core/TransformDto.cs" Link="Contracts/TransformDto.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,24 @@
+{
+  "origin_worktree": "C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-126-sharpconsoleui",
+  "note": "Uncommitted review snapshot; builds and historic visual evidence retain their own source provenance. bin/obj excluded.",
+  "source_sha256": {
+    "global.json": "9cbb87231f2538fc7e1dc9f7f6d112c522db995c55a86583dc499be3fdf519f4",
+    "REVIEW-SNAPSHOT.json": "5497204ad466f574178de34f7ce274a9c3e0505defbf19cdb8469378262fde19",
+    "HeadlessSelfCheck/CheckReport.cs": "dab19cab116fddc42fd1656b9a1300e7569f31ed07f51314f08b6387b7ae5726",
+    "HeadlessSelfCheck/FollowUpChecks.cs": "a06a976e527a42fe17e516ae2a755f7be2af6477566c3c98aa71ac985a0f51be",
+    "HeadlessSelfCheck/HeadlessSelfCheck.csproj": "920b504b914e1bda196b842d9b262c89c7a9c57eec93214ee65ded44f697055d",
+    "HeadlessSelfCheck/LayoutAndScrollChecks.cs": "3622cc538726d6e7cc4711ecc6cb0a94956ea2627678cdfbf38837bbc6f49ea6",
+    "HeadlessSelfCheck/PanelChecks.cs": "90cd2452ed56c26f00ac846ab74e996ae9e9337ccda3fcee02ec8da948728404",
+    "HeadlessSelfCheck/Program.cs": "a1edcfe460cc94abf02862bd6ac483871c17575df6e308cbf2eb8ef60d63be55",
+    "HeadlessSelfCheck/StateAndEventChecks.cs": "49eff08c826cef192d494a4a856870d02af74ba69ae892b812ca70ee1e8eff5f",
+    "TerminalRunner/DemoApplication.cs": "b53660da18e71f9d272cbb97810a512269b7f265286964173c55c3119751ebdf",
+    "TerminalRunner/DemoControls.cs": "d302b390a047e9e47162b9c20ad1c397326763e438d492303ddc6489433e39b4",
+    "TerminalRunner/packages.lock.json": "c7012a20dae73939d4789bc797511d516fc34cbcf0e70f561a9535040be54ead",
+    "TerminalRunner/Program.cs": "ee898dd24570bc86649a27eaa960994a7b1d4ec82b383203208e38b8b111e9ee",
+    "TerminalRunner/TerminalRunner.csproj": "70704d3d3e3264af63ce2ea763d43e03203008fd140e2014438b057b496b2265",
+    "UiModel/ModelTypes.cs": "f7b9faa083b3d66eaacb57689bad895a37a2154ee90fe8bd6d8954f55ab7a486",
+    "UiModel/UiClient.cs": "bc34519681ae85b6ac92da030f24f53dcfd5fdd98de4e90db220f52e697f0a04",
+    "UiModel/UiModel.csproj": "2fdbb0ccdef922bfda5b379cbc768b7c0c1cfce3b8a8f7dcdacecb06b4e736d7",
+    "UiModel/UiState.cs": "59d7f0038bd259e688e52fb142c6e5ff3246b9d23bed320c56ebca6ac89afdf5"
+  }
+}

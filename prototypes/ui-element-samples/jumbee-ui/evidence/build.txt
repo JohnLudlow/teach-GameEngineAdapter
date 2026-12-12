@@ -1,0 +1,11 @@
+  Determining projects to restore...
+  Restored C:\src\git\.herdr\worktrees\teach-GameEngineAdapter\prototype-127-jumbee-console\prototypes\ui-element-samples\jumbee-ui\UiModel\UiModel.csproj (in 1.49 sec).
+  Restored C:\src\git\.herdr\worktrees\teach-GameEngineAdapter\prototype-127-jumbee-console\prototypes\ui-element-samples\jumbee-ui\TerminalRunner\TerminalRunner.csproj (in 3.27 sec).
+  UiModel -> C:\src\git\.herdr\worktrees\teach-GameEngineAdapter\prototype-127-jumbee-console\prototypes\ui-element-samples\jumbee-ui\UiModel\bin\Release\net10.0\UiModel.dll
+  TerminalRunner -> C:\src\git\.herdr\worktrees\teach-GameEngineAdapter\prototype-127-jumbee-console\prototypes\ui-element-samples\jumbee-ui\TerminalRunner\bin\Release\net10.0\TerminalRunner.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:01:06.11

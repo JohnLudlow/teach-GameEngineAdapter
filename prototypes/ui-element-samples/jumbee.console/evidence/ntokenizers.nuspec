@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>NTokenizers</id>
+    <version>6.1.1</version>
+    <title>NTokenizers</title>
+    <authors>crwsolutions</authors>
+    <license type="expression">MIT</license>
+    <licenseUrl>https://licenses.nuget.org/MIT</licenseUrl>
+    <icon>icon.png</icon>
+    <readme>README.md</readme>
+    <projectUrl>https://crwsolutions.github.io/ntokenizers</projectUrl>
+    <description>Collection of stream-capable tokenizers for XML, JSON, HTML, YAML, TOML, Markdown, TypeScript, CSS, C#, SQL, Java, C, C++, Rust, Kotlin, Go, Swift and Python processing. See README for usage and details.</description>
+    <releaseNotes>Updated icon</releaseNotes>
+    <copyright>(c) crwsolutions</copyright>
+    <tags>tokenizer xml json yaml toml md markdown typescript javascript css c# csharp sql java c c++ cpp rust kotlin go swift python stream streaming parse parsing dotnet</tags>
+    <repository type="git" url="https://github.com/crwsolutions/ntokenizers" commit="007cb569518109ab669272929f2e8c29e4d3ab9f" />
+    <dependencies>
+      <group targetFramework=".NETStandard2.0" />
+    </dependencies>
+  </metadata>
+</package>
