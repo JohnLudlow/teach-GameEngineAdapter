@@ -1,0 +1,380 @@
+[
+  {
+    "Sequence": 1,
+    "Kind": 7,
+    "ControlId": "progressDeterminate",
+    "Origin": 1,
+    "From": "0",
+    "To": "1",
+    "Detail": "Idle tick 1 \u2014 no input received"
+  },
+  {
+    "Sequence": 2,
+    "Kind": 6,
+    "ControlId": "progressIndeterminate",
+    "Origin": 1,
+    "From": "0",
+    "To": "1",
+    "Detail": "Indeterminate advances without input"
+  },
+  {
+    "Sequence": 3,
+    "Kind": 1,
+    "ControlId": "btnAction",
+    "Origin": 0,
+    "From": "Action",
+    "To": "Action",
+    "Detail": "Activated Action"
+  },
+  {
+    "Sequence": 4,
+    "Kind": 7,
+    "ControlId": "progressDeterminate",
+    "Origin": 1,
+    "From": "1",
+    "To": "2",
+    "Detail": "Idle tick 2 \u2014 no input received"
+  },
+  {
+    "Sequence": 5,
+    "Kind": 6,
+    "ControlId": "progressIndeterminate",
+    "Origin": 1,
+    "From": "1",
+    "To": "2",
+    "Detail": "Indeterminate advances without input"
+  },
+  {
+    "Sequence": 6,
+    "Kind": 2,
+    "ControlId": "listItems",
+    "Origin": 0,
+    "From": "Alpha",
+    "To": "Gamma",
+    "Detail": "Single selection"
+  },
+  {
+    "Sequence": 7,
+    "Kind": 7,
+    "ControlId": "progressDeterminate",
+    "Origin": 1,
+    "From": "2",
+    "To": "3",
+    "Detail": "Idle tick 3 \u2014 no input received"
+  },
+  {
+    "Sequence": 8,
+    "Kind": 6,
+    "ControlId": "progressIndeterminate",
+    "Origin": 1,
+    "From": "2",
+    "To": "3",
+    "Detail": "Indeterminate advances without input"
+  },
+  {
+    "Sequence": 9,
+    "Kind": 3,
+    "ControlId": "checkEnabled",
+    "Origin": 1,
+    "From": "Unchecked",
+    "To": "Mixed",
+    "Detail": "State change"
+  },
+  {
+    "Sequence": 10,
+    "Kind": 7,
+    "ControlId": "progressDeterminate",
+    "Origin": 1,
+    "From": "3",
+    "To": "4",
+    "Detail": "Idle tick 4 \u2014 no input received"
+  },
+  {
+    "Sequence": 11,
+    "Kind": 6,
+    "ControlId": "progressIndeterminate",
+    "Origin": 1,
+    "From": "3",
+    "To": "4",
+    "Detail": "Indeterminate advances without input"
+  },
+  {
+    "Sequence": 12,
+    "Kind": 3,
+    "ControlId": "checkEnabled",
+    "Origin": 1,
+    "From": "Mixed",
+    "To": "Checked",
+    "Detail": "Activation"
+  },
+  {
+    "Sequence": 13,
+    "Kind": 7,
+    "ControlId": "progressDeterminate",
+    "Origin": 1,
+    "From": "4",
+    "To": "5",
+    "Detail": "Idle tick 5 \u2014 no input received"
+  },
+  {
+    "Sequence": 14,
+    "Kind": 6,
+    "ControlId": "progressIndeterminate",
+    "Origin": 1,
+    "From": "4",
+    "To": "5",
+    "Detail": "Indeterminate advances without input"
+  },
+  {
+    "Sequence": 15,
+    "Kind": 11,
+    "ControlId": "labelStatus",
+    "Origin": 1,
+    "From": "Status: ready",
+    "To": "Status: ready [rev2]",
+    "Detail": "Same logical controls; state untouched"
+  },
+  {
+    "Sequence": 16,
+    "Kind": 11,
+    "ControlId": "listItems",
+    "Origin": 1,
+    "From": "Items",
+    "To": "Items [rev2]",
+    "Detail": "Same logical controls; state untouched"
+  },
+  {
+    "Sequence": 17,
+    "Kind": 7,
+    "ControlId": "progressDeterminate",
+    "Origin": 1,
+    "From": "5",
+    "To": "6",
+    "Detail": "Idle tick 6 \u2014 no input received"
+  },
+  {
+    "Sequence": 18,
+    "Kind": 6,
+    "ControlId": "progressIndeterminate",
+    "Origin": 1,
+    "From": "5",
+    "To": "6",
+    "Detail": "Indeterminate advances without input"
+  },
+  {
+    "Sequence": 19,
+    "Kind": 0,
+    "ControlId": "tabBeta",
+    "Origin": 0,
+    "From": "btnAction",
+    "To": "tabBeta",
+    "Detail": "Focus moved"
+  },
+  {
+    "Sequence": 20,
+    "Kind": 5,
+    "ControlId": "tabsDemo",
+    "Origin": 0,
+    "From": "tabAlpha",
+    "To": "tabBeta",
+    "Detail": "Tab selected"
+  },
+  {
+    "Sequence": 21,
+    "Kind": 7,
+    "ControlId": "progressDeterminate",
+    "Origin": 1,
+    "From": "6",
+    "To": "7",
+    "Detail": "Idle tick 7 \u2014 no input received"
+  },
+  {
+    "Sequence": 22,
+    "Kind": 6,
+    "ControlId": "progressIndeterminate",
+    "Origin": 1,
+    "From": "6",
+    "To": "7",
+    "Detail": "Indeterminate advances without input"
+  },
+  {
+    "Sequence": 23,
+    "Kind": 8,
+    "ControlId": "panelSide",
+    "Origin": 0,
+    "From": "tabBeta",
+    "To": "panelSide",
+    "Detail": "Non-modal panel opened"
+  },
+  {
+    "Sequence": 24,
+    "Kind": 7,
+    "ControlId": "progressDeterminate",
+    "Origin": 1,
+    "From": "7",
+    "To": "8",
+    "Detail": "Idle tick 8 \u2014 no input received"
+  },
+  {
+    "Sequence": 25,
+    "Kind": 6,
+    "ControlId": "progressIndeterminate",
+    "Origin": 1,
+    "From": "-1",
+    "To": "0",
+    "Detail": "Indeterminate advances without input"
+  },
+  {
+    "Sequence": 26,
+    "Kind": 8,
+    "ControlId": "panelModal",
+    "Origin": 0,
+    "From": "tabBeta",
+    "To": "panelModal",
+    "Detail": "Modal panel opened"
+  },
+  {
+    "Sequence": 27,
+    "Kind": 0,
+    "ControlId": "btnCloseModal",
+    "Origin": 0,
+    "From": "tabBeta",
+    "To": "btnCloseModal",
+    "Detail": "Focus moved"
+  },
+  {
+    "Sequence": 28,
+    "Kind": 7,
+    "ControlId": "progressDeterminate",
+    "Origin": 1,
+    "From": "8",
+    "To": "9",
+    "Detail": "Idle tick 9 \u2014 no input received"
+  },
+  {
+    "Sequence": 29,
+    "Kind": 6,
+    "ControlId": "progressIndeterminate",
+    "Origin": 1,
+    "From": "0",
+    "To": "1",
+    "Detail": "Indeterminate advances without input"
+  },
+  {
+    "Sequence": 30,
+    "Kind": 10,
+    "ControlId": "btnAction",
+    "Origin": 0,
+    "From": "btnCloseModal",
+    "To": "(none)",
+    "Detail": "Modal panel blocks underlying interaction"
+  },
+  {
+    "Sequence": 31,
+    "Kind": 7,
+    "ControlId": "progressDeterminate",
+    "Origin": 1,
+    "From": "9",
+    "To": "10",
+    "Detail": "Idle tick 10 \u2014 no input received"
+  },
+  {
+    "Sequence": 32,
+    "Kind": 6,
+    "ControlId": "progressIndeterminate",
+    "Origin": 1,
+    "From": "1",
+    "To": "2",
+    "Detail": "Indeterminate advances without input"
+  },
+  {
+    "Sequence": 33,
+    "Kind": 10,
+    "ControlId": "btnAction",
+    "Origin": 0,
+    "From": "btnCloseModal",
+    "To": "(none)",
+    "Detail": "Modal panel blocks underlying interaction"
+  },
+  {
+    "Sequence": 34,
+    "Kind": 9,
+    "ControlId": "panelModal",
+    "Origin": 0,
+    "From": "btnCloseModal",
+    "To": "tabBeta",
+    "Detail": "Restored eligible prior focus"
+  },
+  {
+    "Sequence": 35,
+    "Kind": 7,
+    "ControlId": "progressDeterminate",
+    "Origin": 1,
+    "From": "10",
+    "To": "11",
+    "Detail": "Idle tick 11 \u2014 no input received"
+  },
+  {
+    "Sequence": 36,
+    "Kind": 6,
+    "ControlId": "progressIndeterminate",
+    "Origin": 1,
+    "From": "2",
+    "To": "3",
+    "Detail": "Indeterminate advances without input"
+  },
+  {
+    "Sequence": 37,
+    "Kind": 9,
+    "ControlId": "panelSide",
+    "Origin": 0,
+    "From": "tabBeta",
+    "To": "tabBeta",
+    "Detail": "Restored eligible prior focus"
+  },
+  {
+    "Sequence": 38,
+    "Kind": 7,
+    "ControlId": "progressDeterminate",
+    "Origin": 1,
+    "From": "11",
+    "To": "12",
+    "Detail": "Idle tick 12 \u2014 no input received"
+  },
+  {
+    "Sequence": 39,
+    "Kind": 6,
+    "ControlId": "progressIndeterminate",
+    "Origin": 1,
+    "From": "3",
+    "To": "4",
+    "Detail": "Indeterminate advances without input"
+  },
+  {
+    "Sequence": 40,
+    "Kind": 4,
+    "ControlId": "panelMain",
+    "Origin": 0,
+    "From": "0,0",
+    "To": "0,3",
+    "Detail": "Applied 0,3"
+  },
+  {
+    "Sequence": 41,
+    "Kind": 7,
+    "ControlId": "progressDeterminate",
+    "Origin": 1,
+    "From": "12",
+    "To": "13",
+    "Detail": "Idle tick 13 \u2014 no input received"
+  },
+  {
+    "Sequence": 42,
+    "Kind": 6,
+    "ControlId": "progressIndeterminate",
+    "Origin": 1,
+    "From": "4",
+    "To": "5",
+    "Detail": "Indeterminate advances without input"
+  }
+]

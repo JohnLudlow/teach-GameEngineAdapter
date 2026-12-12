@@ -1,0 +1,3 @@
+  Determining projects to restore...
+  Restored C:\src\git\.herdr\worktrees\teach-GameEngineAdapter\prototype-127-jumbee-console\prototypes\ui-element-samples\jumbee-ui\UiModel\UiModel.csproj (in 917 ms).
+  Restored C:\src\git\.herdr\worktrees\teach-GameEngineAdapter\prototype-127-jumbee-console\prototypes\ui-element-samples\jumbee-ui\TerminalRunner\TerminalRunner.csproj (in 2.44 sec).

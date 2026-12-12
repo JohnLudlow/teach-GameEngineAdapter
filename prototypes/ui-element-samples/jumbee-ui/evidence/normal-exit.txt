@@ -1,0 +1,7 @@
+- dotnet run --project TerminalRunner -c Release --no-build
+JUMBEE_UI_EXIT tick=90 frames=454 glueMs=0.137 writeMs=4.997 latencyMs=21.935
+- Write-Output JUMBEE_UI_SHELL_USABLE
+JUMBEE_UI_SHELL_USABLE
+╭─  C:/src/git/.herdr/worktrees/teach-GameEngineAdapter/prototype-127-jumbee-console/prototypes/ui-element-samples/jumbee-ui-------------------------------------------------18:33:19
+|  10.0.405  prototype/127/jumbee-console@ ≢  ?2
+╰
